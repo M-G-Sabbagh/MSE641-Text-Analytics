@@ -1,0 +1,59 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.jupyter/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- Data and model artifacts ---
+# The SemEval Clickbait Spoiling dataset is not redistributed in this repo
+data/
+*.jsonl
+
+# Model checkpoints (too large for git)
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.h5
+*.ckpt
+*.tar.gz
+
+# Trainer / wandb / tensorboard logs
+runs/
+logs/
+wandb/
+
+# Local prediction files (only the small sample CSVs are tracked)
+prediction_*.csv
+!Task_1/sample_prediction_task1.csv
+!Task_2/sample_prediction_task2.csv
+task*_submission.csv
+classification_result.jsonl
+spoiler_result.jsonl
